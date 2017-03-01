@@ -92,11 +92,11 @@ shows you the changes you've made to a file since your last commit. For example,
 #### git log 
 prints out information on your past commits. This command:
 
-    $ git diff -10 
+    $ git log -10 
 
 will print out the commit information for your previous 10 commits. This command:
 
-    $ git diff -10 --oneline
+    $ git log -10 --oneline
 
 will print out just the commit message and commit identifier for the previous 10 commits
 
